@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Roboto, Arial, Helvetica, sans-serif;}
+
+body {
+    background: linear-gradient(135deg, #83a7e1, #c4d1e5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    background-color: white;
+    border-radius: 1rem;
+    padding: 20px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 1px 1px 12px rgba(0, 0, 0, 0.4);
+}
+
+#container h1 {
+    position: relative;
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+#container h1::after {
+    content: '';
+    height: 3px;
+    background-color: #7b82cc;
+    width: 40%;
+    border-radius: 1rem;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-top: 10px;
+    transform: translateX(-50%);
+}
+
+#generatorBtn {
+    border-radius: 1rem;
+    padding: 15px;
+    border: none;
+    color: white;
+    background: linear-gradient(120deg,#6873dd, #7452ae);
+    cursor: pointer;
+    margin-bottom: 1.3rem;
+}
+
+#generatorBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.4);
+}
+
+#generatorBtn:active {
+    transform: translateY(0);
+}
+
+#boxContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    width: 100%;
+    gap: 10px;
+}
+
+.colorBox {
+    display: flex;
+    align-items: flex-end;
+    flex: 1 1 100px;
+    max-width: 100px;
+    width: 120px;
+    height: 150px;
+    box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.4);
+    border-radius: 1rem;
+    background-color: grey;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.colorBox:hover {
+    transform: translateY(-10px);
+}
+
+.colorHex {
+    background-color: white;
+    width: 100%;
+    height: 1.5rem;
+    border-radius: 0 0 1rem 1rem;
+    font-size: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3px 8px;
+}
+
+.hexGen {
+    font-weight: 600;
+}
+
+.green2 {
+    color: #37BC7D;
+}
+
+.green:hover {
+    color: #37BC7D;
+}
+
+@media (max-width: 360px) {
+    #generatorBtn {
+        padding: 10px;
+        font-size: 0.8rem;
+    }
+}
